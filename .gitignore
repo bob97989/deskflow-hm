@@ -1,0 +1,15 @@
+*.hap
+*.p12
+*.p7b
+*.cer
+*.cred
+trusted.json
+hilog_dump*.txt
+__pycache__/
+build/
+oh_modules/
+.hvigor/
+.idea/
+local.properties
+win-server/deskflow-core/
+deskflow-core.exe

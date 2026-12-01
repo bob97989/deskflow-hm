@@ -1,0 +1,11 @@
+Third-Party Notices
+
+- Deskflow / Barrier protocol: https://github.com/deskflow/deskflow
+  GPL-2.0-only WITH OpenSSL-Exception. Protocol code in this project is derived from it.
+  This project is NOT affiliated with or endorsed by Deskflow.
+- OpenHarmony NDKInputEventInterceptor sample (napi_init.cpp skeleton)
+  Copyright Huawei Device Co., Ltd., Apache-2.0.
+- Remix Icon (tray icons): https://github.com/Remix-Design/RemixIcon, Apache-2.0.
+
+Deskflow core (deskflow-core.exe) is not included; download it from the upstream releases.
+See harmony-client/NOTICE for further details.
